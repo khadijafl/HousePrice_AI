@@ -15,15 +15,15 @@ stages:
       params.yaml:
         max_depth: 8
         model_type: random_forest
-        n_estimators: 100
+        n_estimators: 150
         random_state: 42
         test_size: 0.2
     outs:
     - path: metrics/metrics.json
       hash: md5
-      md5: 91a81977062b36cbaa512e6341d3f73d
-      size: 161
+      md5: 7f6982a18627d8fb06ece7a716169d44
+      size: 162
     - path: models/model.joblib
       hash: md5
-      md5: 6b3e0b49c5af9fdaf0c0a1b1fc142bae
-      size: 2410211
+      md5: 235006a6994c04590c18b6f33a5ba42b
+      size: 3617635
