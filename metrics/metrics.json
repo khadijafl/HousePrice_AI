@@ -1,0 +1,7 @@
+{
+    "mae_mad": 67834.38,
+    "rmse_mad": 86989.54,
+    "r2": 0.9861,
+    "run_id": "231a74547d1a4812be64b70b911197e1",
+    "model_type": "linear"
+}

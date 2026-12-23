@@ -1,0 +1,5 @@
+.venv/
+mlflow.db
+mlartifacts/
+models/model.joblib
+__pycache__/
